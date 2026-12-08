@@ -1,6 +1,7 @@
 🛒 GeM Price Comparison
 
 A price comparison platform for products listed on the Government e-Marketplace (GeM).
+  •FastAPI •PostgreSQL •REST APIs •Data Scraping
 
 📌 Overview
 
