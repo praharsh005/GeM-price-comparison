@@ -36,7 +36,8 @@ Technologies and frameworks used in the web and mobile applications will be docu
 - Backend: [Add technology]
 - Database: [Add database]
 - Mobile Development: [Add framework]
-- Deployment: Render
+- Deployment: Render 
+- Link:https://gem-price-frontend.onrender.com
 
 🚀 Getting Started
 
